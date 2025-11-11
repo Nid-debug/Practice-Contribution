@@ -957,4 +957,15 @@
     <sub>Usman Yousaf</sub>
 <!-- End of column-79 -->
 </tr>
-</table>
+<!-- Start of column-80 -->
+<td align="center">
+  <a href="https://github.com">
+    <img
+      src="https://i.pinimg.com/1200x/d0/48/e5/d048e55acc6d10c9cf40e2c4b10368d1.jpg"
+      width="100px"
+    />
+    <br />
+    <sub>Shah Rukh</sub>
+  </a>
+</td>
+<!-- End of column-80 -->
